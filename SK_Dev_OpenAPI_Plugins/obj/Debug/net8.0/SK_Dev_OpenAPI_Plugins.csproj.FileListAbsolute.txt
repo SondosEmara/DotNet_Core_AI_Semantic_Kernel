@@ -1,0 +1,6 @@
+D:\Softec\Softec-Projects\POC\Agentic-Ai-Dotnet-Core-Semantic-Kernel\SK_Dev_OpenAPI_Plugins\obj\Debug\net8.0\SK_Dev_OpenAPI_Plugins.csproj.AssemblyReference.cache
+D:\Softec\Softec-Projects\POC\Agentic-Ai-Dotnet-Core-Semantic-Kernel\SK_Dev_OpenAPI_Plugins\obj\Debug\net8.0\SK_Dev_OpenAPI_Plugins.GeneratedMSBuildEditorConfig.editorconfig
+D:\Softec\Softec-Projects\POC\Agentic-Ai-Dotnet-Core-Semantic-Kernel\SK_Dev_OpenAPI_Plugins\obj\Debug\net8.0\SK_Dev_OpenAPI_Plugins.AssemblyInfoInputs.cache
+D:\Softec\Softec-Projects\POC\Agentic-Ai-Dotnet-Core-Semantic-Kernel\SK_Dev_OpenAPI_Plugins\obj\Debug\net8.0\SK_Dev_OpenAPI_Plugins.AssemblyInfo.cs
+D:\Softec\Softec-Projects\POC\Agentic-Ai-Dotnet-Core-Semantic-Kernel\SK_Dev_OpenAPI_Plugins\obj\Debug\net8.0\SK_Dev_OpenAPI_Plugins.csproj.CoreCompileInputs.cache
+D:\Softec\Softec-Projects\POC\Agentic-Ai-Dotnet-Core-Semantic-Kernel\SK_Dev_OpenAPI_Plugins\obj\Debug\net8.0\SK_Dev_OpenAPI_Plugins.sourcelink.json
